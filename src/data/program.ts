@@ -3,6 +3,7 @@ export type Speaker = {
   title?: string; // 직함
   affiliation?: string; // 소속
   presentation_title: string; //발표제목
+  presentation_subtitle?: string; // 발표 부제
   email?: string;
   photo?: string;
   field?: string;
@@ -33,7 +34,9 @@ export const SPEAKERS: Speaker[] = [
     name: "박고은",
     title: "박사",
     affiliation: "(국립산림과학원 산림생태연구과)",
-    presentation_title: "",
+    presentation_title:
+      "기후위기 시대, 산림생태계 정밀관측과 과학기반 산림관리의 새로운 방향",
+    presentation_subtitle: "국가 산림플럭스 관측망의 역할과 미래",
     // photo: "/speakers/seo.jpg",
     // fields: ["농업분야", "기상분야"],
   },
