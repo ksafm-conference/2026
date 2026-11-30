@@ -115,9 +115,7 @@ export default function Page() {
                           <h3 className="text-base md:text-xl font-semibold text-gray-900">
                             {"○ " + sp.presentation_title.trim()}
                             {sp.presentation_subtitle && (
-                              <span className="block">
-                                -{sp.presentation_subtitle}-
-                              </span>
+                              <span> - {sp.presentation_subtitle} -</span>
                             )}
                           </h3>
                         )}
