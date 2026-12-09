@@ -4,6 +4,7 @@ export type Notice = {
   title: string;
   content?: string;
   contentHtml?: string;
+  previewHtml?: string;
   date?: string; // "YYYY-MM-DD"
   pinned?: boolean; // 상세 페이지 상단 고정
   showOnHome?: boolean; // 홈에 노출
@@ -26,6 +27,70 @@ const RECENT_DAYS = 3;
 
 /** 한 곳에서 공지 관리 */
 export const NOTICES: Notice[] = [
+  {
+    id: "notice-2026winter-schedule",
+    title: "2026 동계학술대회 일정표 안내",
+    date: "2026-12-09",
+    showOnHome: true,
+    pinned: true,
+    contentHtml: `
+      <p>2026 한국농림기상학회 동계학술대회 일정표를 안내드립니다.</p>
+      <p>아래에서 전체 7페이지를 확인하실 수 있습니다. 이미지를 누르면 크게 볼 수 있으며, 원본 PDF는 첨부파일에서 다운로드하실 수 있습니다.</p>
+    `,
+    previewHtml: `
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 1 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 1페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-1.jpg" alt="2026 동계학술대회 일정표 1페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 2 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 2페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-2.jpg" alt="2026 동계학술대회 일정표 2페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 3 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-3.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 3페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-3.jpg" alt="2026 동계학술대회 일정표 3페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 4 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-4.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 4페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-4.jpg" alt="2026 동계학술대회 일정표 4페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 5 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-5.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 5페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-5.jpg" alt="2026 동계학술대회 일정표 5페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 6 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-6.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 6페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-6.jpg" alt="2026 동계학술대회 일정표 6페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+      <figure style="margin:1.25rem 0">
+        <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 7 / 7페이지</figcaption>
+        <a href="/notice/2026winter-schedule/page-7.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 7페이지 크게 보기">
+          <img src="/notice/2026winter-schedule/page-7.jpg" alt="2026 동계학술대회 일정표 7페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        </a>
+      </figure>
+    `,
+    attachments: [
+      {
+        label: "(ksafm)2026_동계학술대회_일정표.pdf",
+        href: "/files/(ksafm)2026_동계학술대회_일정표.pdf",
+        type: "pdf",
+        size: "3.79 MB",
+        downloadable: true,
+      },
+    ],
+  },
   // {
   //   title: "2026 하계학술대회 사이트 오픈 및 초록 제출/등록 안내",
   //   href: "/submission",

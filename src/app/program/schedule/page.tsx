@@ -212,8 +212,8 @@ export default function Page() {
                   <Image
                     src={img.src}
                     alt={img.alt}
-                    width={2915}
-                    height={2466}
+                    width={2903}
+                    height={2634}
                     className="block h-auto w-full"
                     unoptimized
                   />

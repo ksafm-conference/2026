@@ -38,6 +38,7 @@ export default function NoticeBoard() {
                 date={n.date}
                 content={n.content}
                 contentHtml={n.contentHtml}
+                previewHtml={n.previewHtml}
                 pinned={n.pinned}
                 attachments={n.attachments}
               />
@@ -96,6 +97,7 @@ function NoticeCard({
   date,
   content,
   contentHtml,
+  previewHtml,
   pinned,
   attachments,
 }: {
@@ -104,6 +106,7 @@ function NoticeCard({
   date?: string;
   content?: string;
   contentHtml?: string;
+  previewHtml?: string;
   pinned?: boolean;
   attachments?: {
     label: string;
@@ -139,12 +142,12 @@ function NoticeCard({
         pinned ? "border-amber-300 bg-amber-50/40" : "bg-white",
       ].join(" ")}
     >
-      <div className="mb-1 flex items-center gap-2">
-        <h3 className=" text-xl md:text-2xl font-semibold text-black">
+      <div className="mb-1 flex items-start gap-2">
+        <h3 className="min-w-0 break-words text-xl md:text-2xl font-semibold text-black">
           {title}
         </h3>
         {pinned && (
-          <span className="rounded bg-amber-500 px-1.5 py-0.5 text-xs font-semibold text-white">
+          <span className="shrink-0 rounded bg-amber-500 px-1.5 py-0.5 text-xs font-semibold text-white">
             고정
           </span>
         )}
@@ -183,26 +186,26 @@ function NoticeCard({
               return (
                 <li
                   key={f.href}
-                  className="flex items-center justify-between gap-3"
+                  className="flex min-w-0 flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3"
                 >
                   <a
                     href={hrefFixed}
                     target={target}
                     rel={rel}
                     download={f.downloadable ? "" : undefined} // ✅ 눌러서 바로 다운로드
-                    className="inline-flex items-center gap-2 text-blue-700 hover:underline"
+                    className="inline-flex min-w-0 max-w-full items-start gap-2 text-blue-700 hover:underline"
                     aria-label={`${f.label} 다운로드`}
                   >
                     {/* 파일 타입 뱃지(간단 아이콘 대체) */}
-                    <span className="inline-flex items-center rounded border border-blue-200 bg-white px-1.5 py-0.5 text-[11px] font-semibold text-blue-600">
+                    <span className="inline-flex shrink-0 items-center rounded border border-blue-200 bg-white px-1.5 py-0.5 text-[11px] font-semibold text-blue-600">
                       {f.type?.toUpperCase() ?? "FILE"}
                     </span>
-                    <span className="text-sm">{f.label}</span>
+                    <span className="min-w-0 text-sm [overflow-wrap:anywhere]">{f.label}</span>
                   </a>
 
                   {/* 용량 표시 */}
                   {f.size && (
-                    <span className="shrink-0 text-[12px] text-gray-500">
+                    <span className="shrink-0 self-end text-[12px] text-gray-500 sm:self-auto">
                       {f.size}
                     </span>
                   )}
@@ -211,6 +214,14 @@ function NoticeCard({
             })}
           </ul>
         </div>
+      )}
+      {previewHtml && (
+        <div
+          className="prose prose-zinc mt-4 max-w-none text-sm md:text-lg leading-6 [&_*]:!break-words"
+          dangerouslySetInnerHTML={{
+            __html: prefixBasePathInHtml(previewHtml),
+          }}
+        />
       )}
     </article>
   );
