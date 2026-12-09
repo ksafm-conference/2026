@@ -26,23 +26,23 @@ export default function Page() {
       </SectionTitle>
       <section className="space-y-5">
         <div className="space-y-2">
-          <p className="text-lg md:flex gap-1 items-center">
-            <span className="flex gap-1">
-              <MapPinHouse />
+          <div className="flex items-start gap-2 text-base leading-relaxed sm:text-lg">
+            <MapPinHouse className="mt-1 h-5 w-5 shrink-0" aria-hidden="true" />
+            <p className="min-w-0 break-words">
               주소 : 부산 해운대구 마린시티3로 52 (
-            </span>
-            <a
-              href="https://www.hanwharesort.co.kr/irsweb/resort3/resort/rs_contact.do?bp_cd=0801"
-              className="underline underline-offset-2 ml-16 md:ml-0 text-indigo-600"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              한화리조트 해운대
-            </a>{" "}
-            )
-          </p>
-          <p className="text-lg flex gap-1 items-center">
-            <Phone />
+              <a
+                href="https://www.hanwharesort.co.kr/irsweb/resort3/resort/rs_contact.do?bp_cd=0801"
+                className="text-indigo-600 underline underline-offset-2"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                한화리조트 해운대
+              </a>
+              )
+            </p>
+          </div>
+          <p className="flex items-center gap-2 text-base sm:text-lg">
+            <Phone className="h-5 w-5 shrink-0" aria-hidden="true" />
             <a href="tel:0517495500"> 전화 : 051-749-5500</a>
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function Page() {
 
       {/* 오시는 길 (How to go there) */}
 
-      <section className="mt-8 rounded-2xl border bg-white p-6 shadow-sm">
+      <section className="mt-8 min-w-0 rounded-2xl border bg-white p-4 shadow-sm sm:p-6">
         <SectionTitle icon={ICON_IMAGE} as="h2" className="text-2xl">
           오시는 길
         </SectionTitle>
@@ -65,35 +65,35 @@ export default function Page() {
       </section>
 
       {/* 문의 (Inquiry) */}
-      <section className="mt-6 rounded-2xl border bg-white p-6 shadow-sm">
+      <section className="mt-6 rounded-2xl border bg-white p-4 shadow-sm sm:p-6">
         <SectionTitle icon={ICON_IMAGE} as="h2" className="text-2xl">
           문의
         </SectionTitle>
-        <div className="grid gap-2 text-sm text-gray-800">
-          <div className="flex items-center gap-2">
-            <span className="inline-block w-16 shrink-0 text-gray-600">
+        <div className="grid gap-3 text-sm text-gray-800">
+          <div className="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-2">
+            <span className="text-gray-600">
               이메일
             </span>
             <a
               href="mailto:ksafm1@gmail.com"
-              className="underline underline-offset-2"
+              className="min-w-0 break-words underline underline-offset-2"
             >
               {ORG.email}
             </a>
           </div>
-          <div className="flex items-center gap-2">
-            <span className="inline-block w-16 shrink-0 text-gray-600">
+          <div className="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-2">
+            <span className="text-gray-600">
               전화
             </span>
             <a href="tel:07044177125" className="underline underline-offset-2">
               {ORG.phone}
             </a>
           </div>
-          <div className="flex items-start gap-2">
-            <span className="inline-block w-16 shrink-0 pt-0.5 text-gray-600">
+          <div className="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-2">
+            <span className="text-gray-600">
               주소
             </span>
-            <span>{ORG.address}</span>
+            <span className="min-w-0 break-words">{ORG.address}</span>
           </div>
         </div>
       </section>

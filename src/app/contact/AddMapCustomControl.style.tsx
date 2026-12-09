@@ -2,7 +2,6 @@
 export default function AddMapCustomControlStyle() {
   return (
     <style>{`
-html, body {width:100%;height:100%;margin:0;padding:0;}
 .map_wrap {position:relative;overflow:hidden;width:100%;}
 .radius_border{border:1px solid #919191;border-radius:5px;}
 

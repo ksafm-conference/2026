@@ -53,12 +53,20 @@ export default function Page() {
         </ol>
       </nav>
 
-      <section className="mb-8 rounded-2xl border bg-white p-6 shadow-sm">
+      <section className="mb-8 rounded-2xl border bg-white p-4 shadow-sm sm:p-6">
         <SectionTitle icon={ICON_IMAGE} as="h1" className="text-xl">
           등록비
         </SectionTitle>
-        <div className="overflow-hidden rounded-xl border border-gray-400">
-          <table className="w-full table-fixed border-collapse text-center text-base md:text-lg">
+        <p className="mb-3 text-xs text-indigo-700 sm:hidden">
+          표를 좌우로 밀어 전체 내용을 확인할 수 있습니다.
+        </p>
+        <div
+          className="max-w-full overflow-x-auto overscroll-x-contain rounded-xl border border-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+          tabIndex={0}
+          role="region"
+          aria-label="등록비 표"
+        >
+          <table className="w-full min-w-[28rem] table-fixed border-collapse text-center text-base md:text-lg">
             <colgroup>
               <col className="w-[18.18%]" />
               <col className="w-[45.45%]" />

@@ -52,7 +52,7 @@ export default function Page() {
           </div>
           <div className="mt-8 space-y-5 text-base/[1.8] sm:mt-10 sm:space-y-6 sm:text-lg/[1.8] lg:text-xl/[1.8]">
             {paragraphs.map((paragraph) => (
-              <p key={paragraph} className="break-words break-keep whitespace-pre-wrap">
+              <p key={paragraph} className="break-words whitespace-pre-wrap text-justify">
                 {paragraph}
               </p>
             ))}

@@ -105,14 +105,14 @@ export default function Page() {
             </div>
 
             {/* ▶ 메인 CTA 버튼 3개 (프로그램 / 참가등록 / 초록제출) */}
-            <div className="grid gap-2 grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 xl:grid-cols-3">
               {home.ctas.map((btn) => {
                 const t = theme[btn.color as keyof typeof theme];
                 const inner = (
                   <span
                     className={[
                       "inline-flex w-full items-center justify-between gap-3",
-                      "rounded-xl border px-5 py-4",
+                      "rounded-xl border px-4 py-4 sm:px-5",
                       "text-sm lg:text-base font-semibold shadow-md transition",
                       t.gradient,
                       t.text,
@@ -124,9 +124,9 @@ export default function Page() {
                       "focus-visible:outline-none focus-visible:ring-4",
                     ].join(" ")}
                   >
-                    <span className="whitespace-pre-line">{btn.label}</span>
+                    <span className="break-keep whitespace-pre-line">{btn.label}</span>
                     <ChevronRight
-                      className="h-5 w-5 opacity-90"
+                      className="h-5 w-5 shrink-0 opacity-90"
                       aria-hidden="true"
                     />
                   </span>
@@ -139,7 +139,7 @@ export default function Page() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${btn.label} 바로가기`}
-                    className="block"
+                    className="block min-w-0"
                   >
                     {inner}
                   </a>
@@ -148,6 +148,7 @@ export default function Page() {
                     key={btn.label}
                     href={btn.href}
                     aria-label={`${btn.label} 바로가기`}
+                    className="block min-w-0"
                   >
                     {inner}
                   </Link>
@@ -223,27 +224,27 @@ export default function Page() {
                     href={n.href}
                     target={n.external ? "_blank" : undefined}
                     rel={n.external ? "noopener noreferrer" : undefined}
-                    className="group flex w-full items-center justify-between px-4 py-3 text-base md:text-lg text-gray-800"
+                    className="group flex w-full items-center justify-between gap-3 px-4 py-3 text-base md:text-lg text-gray-800"
                   >
-                    <span className="inline-flex items-center gap-2">
+                    <span className="inline-flex min-w-0 items-center gap-2">
                       {/* ✅ 핀 아이콘 (상단고정) */}
                       {n.pin && (
                         <Pin
-                          className="h-4 w-4 text-indigo-700"
+                          className="h-4 w-4 shrink-0 text-indigo-700"
                           aria-label="상단 고정"
                         />
                       )}
                       {/* 제목 */}
-                      <span className="group-hover:underline">{n.title}</span>
+                      <span className="min-w-0 break-words group-hover:underline">{n.title}</span>
                       {/* ✅ NEW 배지 (최근 글) */}
                       {n.isNew && (
-                        <span className="ml-1 inline-flex items-center rounded-full border-[0.5px] border-red-200 bg-red-50 px-0.5 py-1 text-[8px] leading-none              font-semibold text-red-600">
+                        <span className="ml-1 inline-flex shrink-0 items-center rounded-full border-[0.5px] border-red-200 bg-red-50 px-0.5 py-1 text-[8px] leading-none              font-semibold text-red-600">
                           NEW
                         </span>
                       )}
                     </span>
 
-                    <ArrowRight className="h-4 w-4 text-gray-500" />
+                    <ArrowRight className="h-4 w-4 shrink-0 text-gray-500" />
                   </Link>
                 </li>
               ))}
