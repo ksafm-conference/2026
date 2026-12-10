@@ -40,51 +40,51 @@ export const NOTICES: Notice[] = [
     previewHtml: `
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 1 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 1페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-1.jpg" alt="2026 동계학술대회 일정표 1페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 1페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-1.jpg" alt="2026 동계학술대회 일정표 1페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 2 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 2페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-2.jpg" alt="2026 동계학술대회 일정표 2페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 2페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-2.jpg" alt="2026 동계학술대회 일정표 2페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 3 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-3.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 3페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-3.jpg" alt="2026 동계학술대회 일정표 3페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-3.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 3페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-3.jpg" alt="2026 동계학술대회 일정표 3페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 4 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-4.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 4페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-4.jpg" alt="2026 동계학술대회 일정표 4페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-4.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 4페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-4.jpg" alt="2026 동계학술대회 일정표 4페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 5 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-5.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 5페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-5.jpg" alt="2026 동계학술대회 일정표 5페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-5.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 5페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-5.jpg" alt="2026 동계학술대회 일정표 5페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 6 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-6.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 6페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-6.jpg" alt="2026 동계학술대회 일정표 6페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-6.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 6페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-6.jpg" alt="2026 동계학술대회 일정표 6페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
       <figure style="margin:1.25rem 0">
         <figcaption style="margin-bottom:.5rem;font-weight:600">일정표 7 / 7페이지</figcaption>
-        <a href="/notice/2026winter-schedule-v2/page-7.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 7페이지 크게 보기">
-          <img src="/notice/2026winter-schedule-v2/page-7.jpg" alt="2026 동계학술대회 일정표 7페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
+        <a href="/notice/2026winter-schedule-v3/page-7.jpg" target="_blank" rel="noopener noreferrer" aria-label="일정표 7페이지 크게 보기">
+          <img src="/notice/2026winter-schedule-v3/page-7.jpg" alt="2026 동계학술대회 일정표 7페이지" width="1557" height="2200" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px" />
         </a>
       </figure>
     `,
     attachments: [
       {
-        label: "(ksafm)2026_동계학술대회_일정표v2.pdf",
-        href: "/files/(ksafm)2026_동계학술대회_일정표v2.pdf",
+        label: "(ksafm)2026_동계학술대회_일정표v3.pdf",
+        href: "/files/(ksafm)2026_동계학술대회_일정표v3.pdf",
         type: "pdf",
         size: "3.78 MB",
         downloadable: true,
